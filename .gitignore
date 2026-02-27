@@ -1,0 +1,9 @@
+data/OSA_UKB_variables_baseline_cleaned.csv
+data/OSA_UKB_variables_baseline.csv
+data/OSA_UKB_variables.csv
+ctgan_out/real_dev.csv
+ctgan_out/real_test_LOCKED.csv
+ctgan_out/real_train.csv
+gaussian_out/real_dev.csv
+gaussian_out/real_test_LOCKED.csv
+gaussian_out/real_train.csv

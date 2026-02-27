@@ -1,0 +1,10 @@
+{
+  "synth": "CTGAN",
+  "best_epochs": 300,
+  "requested_syn_n": 50000,
+  "requested_case_frac": 0.2,
+  "observed_case_frac": 0.2,
+  "train_rows": 361662,
+  "dev_rows": 90416,
+  "test_rows": 50231
+}
